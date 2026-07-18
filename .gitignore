@@ -1,0 +1,18 @@
+# Serena memory (tool metadata, not project content)
+.serena/
+
+# Build output
+build/
+*.obj
+*.exe
+*.sym
+*.map
+*.err
+
+# OS artifacts
+Thumbs.db
+.DS_Store
+nul
+
+# Watcom temp
+*.tmp
